@@ -2,6 +2,9 @@
 
 A workshop-friendly, minimalistic **ATmega328P** development board designed for **single-layer PCB fabrication**.
 
+<img width="232" height="253" alt="PCB_PCB1_2025-12-01" src="https://github.com/user-attachments/assets/0e0dbcd4-9f74-4da7-8c6d-676acb77c7a9" />
+<img width="2160" height="2192" alt="3D_PCB1_2025-12-01" src="https://github.com/user-attachments/assets/4481d60d-8845-4807-a3b2-a00d2a3d762b" />
+
 ---
 
 ## Introduction
